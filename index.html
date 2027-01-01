@@ -53,22 +53,12 @@
             border: 1px solid var(--border-default);
             border-radius: 12px;
         }
-        .metric-card {
-            background-color: var(--bg-surface);
-            border: 1px solid var(--border-default);
-            border-radius: 10px;
-            transition: all 0.2s ease-in-out;
-        }
-        .metric-card:hover {
-            transform: translateY(-2px);
-            border-color: var(--accent);
-        }
     </style>
 </head>
 <body class="min-h-screen py-10 px-4 sm:px-6 lg:px-8 transition-colors duration-200">
     <!-- Floating Dark / Light Mode Toggle -->
     <div class="fixed top-5 right-5 z-50">
-        <button id="themeToggle" onclick="toggleTheme()" class="polaris-card px-3.5 py-2 text-xs font-semibold flex items-center gap-2 shadow-md hover:border-emerald-500 transition-all active:scale-95">
+        <button id="themeToggle" onclick="toggleTheme()" aria-label="Toggle dark/light theme" class="polaris-card px-3.5 py-2 text-xs font-semibold flex items-center gap-2 shadow-md hover:border-emerald-500 transition-all active:scale-95">
             <span id="themeIcon">☀️</span> <span id="themeText">Light</span>
         </button>
     </div>
@@ -88,225 +78,78 @@
                     </span>
                 </div>
                 <p class="text-sm font-medium text-emerald-600 dark:text-emerald-400 mb-2">
-                    IT Project Manager & Systems Engineer · Davao Del Norte State College of Panabo · BSIT 3rd Year
+                    IT Project Manager & Systems Engineer · Davao Del Norte State College of Panabo
                 </p>
                 <p class="text-xs text-secondary max-w-2xl leading-relaxed">
-                    Architecting high-concurrency systems, AI retrieval pipelines, distributed state synchronization, MLOps engines, and automated GitOps IaC deployment pipelines under PMBOK/IEEE project governance standards.
+                    Distributed systems, retrieval pipelines, and MLOps under PMBOK/IEEE governance standards.
                 </p>
             </div>
             <div class="flex md:flex-col gap-2.5 w-full md:w-auto">
                 <a href="https://github.com/dev-terminalzero" target="_blank" rel="noopener noreferrer" class="polaris-card px-4 py-2.5 text-xs font-bold text-center hover:border-emerald-500 transition-all flex-1 md:flex-none hover:shadow-sm">
                     GitHub Profile
                 </a>
-                <a href="mailto:earljohnbplaza@gmail.com" class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-lg text-xs font-bold text-center transition-all flex-1 md:flex-none shadow-sm hover:shadow-emerald-500/20">
+                <a href="/cdn-cgi/l/email-protection#b2d7d3c0ded8dddadcd0c2ded3c8d3f2d5dfd3dbde9cd1dddf" class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-lg text-xs font-bold text-center transition-all flex-1 md:flex-none shadow-sm hover:shadow-emerald-500/20">
                     Contact Email
                 </a>
             </div>
         </header>
 
-        <!-- Verified Metrics Bar -->
-        <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div class="metric-card p-4 text-center border-t-2 border-t-blue-500">
-                <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">6</div>
-                <div class="text-[10px] font-bold text-secondary uppercase tracking-widest mt-1">GitHub Repositories</div>
-            </div>
-            <div class="metric-card p-4 text-center border-t-2 border-t-emerald-500">
-                <div class="text-2xl sm:text-3xl font-extrabold text-emerald-500">415</div>
-                <div class="text-[10px] font-bold text-secondary uppercase tracking-widest mt-1">Tests in 3 Public Projects</div>
-            </div>
-            <div class="metric-card p-4 text-center border-t-2 border-t-purple-500">
-                <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">3</div>
-                <div class="text-[10px] font-bold text-secondary uppercase tracking-widest mt-1">Repos With CI</div>
-            </div>
-            <div class="metric-card p-4 text-center border-t-2 border-t-amber-500">
-                <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">2026</div>
-                <div class="text-[10px] font-bold text-secondary uppercase tracking-widest mt-1">Active Audit Cycle</div>
-            </div>
-        </section>
-
-        <!-- Selected Projects Grid -->
+        <!-- Projects -->
         <main>
-            <div class="flex items-center justify-between mb-5">
-                <h2 class="text-xs font-bold uppercase tracking-widest text-secondary">Core Systems & Engineering Repositories</h2>
-                <span class="text-[10px] font-mono text-secondary">4 Flagship Engines</span>
-            </div>
+            <h2 class="text-xs font-bold uppercase tracking-widest text-secondary mb-5">Projects</h2>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-                <!-- Project 1: gitops-infra-pipeline -->
-                <div class="polaris-card p-6 flex flex-col justify-between hover:border-emerald-500 transition-all duration-200 hover:-translate-y-1 shadow-sm group">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-500 border border-blue-500/20">
-                                DEVOPS & IAC
-                            </span>
-                            <span class="text-[10px] font-mono text-emerald-500 font-semibold">[30 TESTS PASSING]</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-slate-900 dark:text-white group-hover:text-emerald-500 transition-colors">gitops-infra-pipeline</h3>
-                        <p class="text-xs sm:text-sm text-secondary mb-4 leading-relaxed">
-                            Automated GitOps CI/CD pipeline with Trivy DevSecOps gates, WBS compliance, microservices, modular Terraform IaC, and zero-downtime canary rollbacks.
-                        </p>
-
-                        <!-- macOS Terminal Header -->
-                        <div class="bg-slate-950 rounded-lg border border-slate-800 overflow-hidden mb-4 text-xs font-mono">
-                            <div class="bg-slate-900 px-3 py-1.5 border-b border-slate-800 flex items-center gap-1.5">
-                                <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                                <span class="text-[10px] text-slate-500 ml-2">bash — pytest tests/</span>
-                            </div>
-                            <div class="p-3 text-slate-300 space-y-1">
-                                <div class="text-slate-500">$ pytest tests/</div>
-                                <div class="text-emerald-400">>> 30 passed in 0.55s [OK]</div>
-                                <div class="text-slate-400">>> Trivy Vulnerability Scan: 0 Critical</div>
-                                <div class="text-slate-400">>> WBS Governance Compliance Verified</div>
-                            </div>
-                        </div>
-
-                        <!-- Tech Stack Micro-Pills -->
-                        <div class="flex flex-wrap gap-1.5 mb-4">
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Terraform</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Docker</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Trivy DevSecOps</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Nginx Canary</span>
-                        </div>
+                <article class="polaris-card p-6 shadow-sm">
+                    <div class="flex items-baseline justify-between gap-3 mb-2">
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                            <a href="https://github.com/dev-terminalzero/gitops-infra-pipeline" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500 hover:underline">gitops-infra-pipeline</a>
+                        </h3>
+                        <span class="text-xs font-mono text-secondary">2026</span>
                     </div>
-                    <a href="https://github.com/dev-terminalzero/gitops-infra-pipeline" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-emerald-600 dark:text-emerald-400 group-hover:underline gap-1 pt-2 border-t border-default">
-                        View Repository <span class="transition-transform duration-200 group-hover:translate-x-1">&rarr;</span>
-                    </a>
-                </div>
+                    <p class="text-sm text-secondary leading-relaxed">
+                        GitOps IaC pipeline with Terraform, Docker services, Trivy scanning, and Nginx canary routing.
+                    </p>
+                </article>
 
-                <!-- Project 2: rfc-rag-pipeline -->
-                <div class="polaris-card p-6 flex flex-col justify-between hover:border-emerald-500 transition-all duration-200 hover:-translate-y-1 shadow-sm group">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-purple-500/10 text-purple-500 border border-purple-500/20">
-                                AI & DATA
-                            </span>
-                            <span class="text-[10px] font-mono text-emerald-500 font-semibold">[210 TESTS]</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-slate-900 dark:text-white group-hover:text-emerald-500 transition-colors">RFC RAG Pipeline</h3>
-                        <p class="text-xs sm:text-sm text-secondary mb-4 leading-relaxed">
-                            Retrieval-Augmented Generation infrastructure indexing technical IETF RFC standards into BM25/ChromaDB vector storage with structural, section-aware chunking.
-                        </p>
-
-                        <!-- macOS Terminal Header -->
-                        <div class="bg-slate-950 rounded-lg border border-slate-800 overflow-hidden mb-4 text-xs font-mono">
-                            <div class="bg-slate-900 px-3 py-1.5 border-b border-slate-800 flex items-center gap-1.5">
-                                <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                                <span class="text-[10px] text-slate-500 ml-2">pytest — tests/</span>
-                            </div>
-                            <div class="p-3 text-slate-300 space-y-1">
-                                <div class="text-slate-500">$ pytest tests/</div>
-                                <div class="text-emerald-400">>> 210 collected (4 need model downloads)</div>
-                                <div class="text-slate-400">>> BM25 Okapi & Hybrid Vector Search: Ready</div>
-                                <div class="text-slate-400">>> WBS Governance Compliance Verified</div>
-                            </div>
-                        </div>
-
-                        <!-- Tech Stack Micro-Pills -->
-                        <div class="flex flex-wrap gap-1.5 mb-4">
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Python 3.11</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">BM25 Okapi</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">ChromaDB</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Hybrid RAG</span>
-                        </div>
+                <article class="polaris-card p-6 shadow-sm">
+                    <div class="flex items-baseline justify-between gap-3 mb-2">
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                            <a href="https://github.com/dev-terminalzero/rfc-rag-pipeline" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500 hover:underline">rfc-rag-pipeline</a>
+                        </h3>
+                        <span class="text-xs font-mono text-secondary">2025</span>
                     </div>
-                    <a href="https://github.com/dev-terminalzero/rfc-rag-pipeline" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-emerald-600 dark:text-emerald-400 group-hover:underline gap-1 pt-2 border-t border-default">
-                        View Repository <span class="transition-transform duration-200 group-hover:translate-x-1">&rarr;</span>
-                    </a>
-                </div>
+                    <p class="text-sm text-secondary leading-relaxed">
+                        Hybrid retrieval over IETF RFCs combining dense embeddings and BM25 via Reciprocal Rank Fusion.
+                    </p>
+                </article>
 
-                <!-- Project 3: convergence-crdt -->
-                <div class="polaris-card p-6 flex flex-col justify-between hover:border-emerald-500 transition-all duration-200 hover:-translate-y-1 shadow-sm group">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-500 border border-cyan-500/20">
-                                DISTRIBUTED SYSTEMS
-                            </span>
-                            <span class="text-[10px] font-mono text-emerald-500 font-semibold">[183 TESTS PASSING]</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-slate-900 dark:text-white group-hover:text-emerald-500 transition-colors">Convergence CRDT</h3>
-                        <p class="text-xs sm:text-sm text-secondary mb-4 leading-relaxed">
-                            Op-based RGA text CRDT in Python with causal delivery and tombstone garbage collection, plus JavaScript LWW-Set and PN-Counter primitives.
-                        </p>
-
-                        <!-- macOS Terminal Header -->
-                        <div class="bg-slate-950 rounded-lg border border-slate-800 overflow-hidden mb-4 text-xs font-mono">
-                            <div class="bg-slate-900 px-3 py-1.5 border-b border-slate-800 flex items-center gap-1.5">
-                                <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                                <span class="text-[10px] text-slate-500 ml-2">pytest + node</span>
-                            </div>
-                            <div class="p-3 text-slate-300 space-y-1">
-                                <div class="text-slate-500">$ pytest tests/ && node --test test/crdt.test.js</div>
-                                <div class="text-emerald-400">>> 151 Python + 32 JS passed</div>
-                                <div class="text-slate-400">>> P2P Network Partition Reconciliation: Verified</div>
-                                <div class="text-slate-400">>> WBS Governance Compliance Verified</div>
-                            </div>
-                        </div>
-
-                        <!-- Tech Stack Micro-Pills -->
-                        <div class="flex flex-wrap gap-1.5 mb-4">
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Node.js</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">CRDTs</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">P2P Network Sync</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Local-First</span>
-                        </div>
+                <article class="polaris-card p-6 shadow-sm">
+                    <div class="flex items-baseline justify-between gap-3 mb-2">
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                            <a href="https://github.com/dev-terminalzero/convergence-crdt" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500 hover:underline">convergence-crdt</a>
+                        </h3>
+                        <span class="text-xs font-mono text-secondary">2025</span>
                     </div>
-                    <a href="https://github.com/dev-terminalzero/convergence-crdt" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-emerald-600 dark:text-emerald-400 group-hover:underline gap-1 pt-2 border-t border-default">
-                        View Repository <span class="transition-transform duration-200 group-hover:translate-x-1">&rarr;</span>
-                    </a>
-                </div>
+                    <p class="text-sm text-secondary leading-relaxed">
+                        Op-based RGA CRDT in Python with causal delivery; separate JavaScript state-based primitives.
+                    </p>
+                </article>
 
-                <!-- Project 4: salary-predictor -->
-                <div class="polaris-card p-6 flex flex-col justify-between hover:border-emerald-500 transition-all duration-200 hover:-translate-y-1 shadow-sm group">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-500 border border-amber-500/20">
-                                MACHINE LEARNING & MLOPS
-                            </span>
-                            <span class="text-[10px] font-mono text-emerald-500 font-semibold">[22 TESTS PASSING]</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2 text-slate-900 dark:text-white group-hover:text-emerald-500 transition-colors">Salary Predictor</h3>
-                        <p class="text-xs sm:text-sm text-secondary mb-4 leading-relaxed">
-                            XGBoost regression pipeline ($9,903 MAE) with FastAPI serving, Docker runtime containerization, and SHAP HTML waterfall visualization export.
-                        </p>
-
-                        <!-- macOS Terminal Header -->
-                        <div class="bg-slate-950 rounded-lg border border-slate-800 overflow-hidden mb-4 text-xs font-mono">
-                            <div class="bg-slate-900 px-3 py-1.5 border-b border-slate-800 flex items-center gap-1.5">
-                                <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
-                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                                <span class="text-[10px] text-slate-500 ml-2">pytest — tests/</span>
-                            </div>
-                            <div class="p-3 text-slate-300 space-y-1">
-                                <div class="text-slate-500">$ pytest tests/</div>
-                                <div class="text-emerald-400">>> 22 passed</div>
-                                <div class="text-slate-400">>> XGBoost & SHAP Waterfall Export: Ready</div>
-                                <div class="text-slate-400">>> WBS Governance Compliance Verified</div>
-                            </div>
-                        </div>
-
-                        <!-- Tech Stack Micro-Pills -->
-                        <div class="flex flex-wrap gap-1.5 mb-4">
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">XGBoost</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">FastAPI</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Docker</span>
-                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">SHAP HTML</span>
-                        </div>
+                <article class="polaris-card p-6 shadow-sm">
+                    <div class="flex items-baseline justify-between gap-3 mb-2">
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                            <a href="https://github.com/dev-terminalzero/salary-predictor" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500 hover:underline">salary-predictor</a>
+                        </h3>
+                        <span class="text-xs font-mono text-secondary">2025</span>
                     </div>
-                    <a href="https://salary-predictor-6c83.onrender.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline pb-3">
-                        Try the live demo (first load can take a minute)
+                    <p class="text-sm text-secondary leading-relaxed">
+                        XGBoost salary prediction API with FastAPI, Docker, and SHAP explainability.
+                    </p>
+                    <a href="https://salary-predictor-6c83.onrender.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline mt-3">
+                        Live demo <span class="font-normal text-secondary">(free tier — first load can take ~1 minute)</span>
                     </a>
-                    <a href="https://github.com/dev-terminalzero/salary-predictor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-emerald-600 dark:text-emerald-400 group-hover:underline gap-1 pt-2 border-t border-default">
-                        View Repository <span class="transition-transform duration-200 group-hover:translate-x-1">&rarr;</span>
-                    </a>
-                </div>
+                </article>
 
             </div>
         </main>
@@ -318,7 +161,7 @@
     </div>
 
     <!-- Dark/Light Theme Script -->
-    <script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
         function applyTheme(isDark) {
             if (isDark) {
                 document.documentElement.classList.add('dark');
@@ -346,5 +189,6 @@
             applyTheme(systemPrefersDark);
         }
     </script>
-</body>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a72ebc9a9e6ce355',t:'MTc5ODc3NzI4MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a72ebc9a9e6ce355',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
